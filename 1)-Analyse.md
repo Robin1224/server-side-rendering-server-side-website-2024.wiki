@@ -1,4 +1,4 @@
-* [Briefing/Debriefing](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/wiki/1%29-Analyse#briefingdebriefing)
+* [Briefing / Debriefing](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/wiki/1%29-Analyse#briefingdebriefing)
 * [Data Model](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/wiki/1%29-Analyse#data-model)
 * [Team Canvas](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/wiki/1%29-Analyse#team-canvas)
 
