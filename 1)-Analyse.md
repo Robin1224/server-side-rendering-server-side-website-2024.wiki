@@ -1,6 +1,6 @@
-In de analysefase zijn de volgende onderwerpen aan bod gekomen:
-* Briefing/debriefing
-* Data model
+* Briefing/Debriefing
+* Data Model
+* Team Canvas
 
 # 04/03/2024
 
