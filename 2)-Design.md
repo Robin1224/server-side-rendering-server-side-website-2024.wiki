@@ -19,4 +19,4 @@ Ook heb ik een breakdown schets gemaakt voor een card component.
 
 ## UML Diagram
 
-![image](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/assets/81151231/071bbdff-449f-4045-87e5-ccd1cef733ab)
+![image](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/assets/81151231/8f9d728f-10a9-4025-8b8f-2b912d53e4ab)
