@@ -14,3 +14,9 @@ Ik heb vandaag 4 wireframes gemaakt voor mijn design.
 Ook heb ik een breakdown schets gemaakt voor een card component.
 
 ![image](https://media.discordapp.net/attachments/798575793617502239/1214187550923825172/IMG_0437.jpg?ex=65f83346&is=65e5be46&hm=fb18f2d0a608464e065302166194323810acd1445f3f4799846e69ce8fd90af5&=&format=webp)
+
+# 08/02/2024
+
+## UML Diagram
+
+![image](https://github.com/Robin1224/server-side-rendering-server-side-website-2024/assets/81151231/071bbdff-449f-4045-87e5-ccd1cef733ab)
